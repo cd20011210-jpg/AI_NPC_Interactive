@@ -1,0 +1,13 @@
+{
+  "name": "ai-npc-interactive-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local credential-holding proxy for the AI NPC Unity demo.",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,35 @@
+# Unity generated data and local build output
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]serSettings/
+[Mm]emoryCaptures/
+[Bb]uild/
+[Bb]uilds/
+[Aa]ssetStoreTools*
+
+# IDE and generated project files
+.idea/
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# Local backend secrets and dependencies
+Backend/.env
+Backend/node_modules/
+Backend/npm-debug.log*
+
+# Local logs and OS files
+unity-create.log
+*.log
+.DS_Store
+Thumbs.db
